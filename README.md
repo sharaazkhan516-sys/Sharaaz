@@ -1,0 +1,2 @@
+# Sharaaz
+AI generator
